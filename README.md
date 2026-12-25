@@ -27,6 +27,8 @@ Contact: [LinkedIn](https://www.linkedin.com/in/tomomasa-sekino-b42b0b348/)
 
 These are my own work, not client projects.
 
+- [arbw-rag](https://github.com/TomomasaSekino/arbw-rag): RAG foundation in production: daily WordPress sync, embeddings, PostgreSQL/pgvector and authenticated APIs on n8n
+- [shaman-n8n](https://github.com/TomomasaSekino/shaman-n8n): article drafting pipeline in production: web research, text, images and WordPress drafts on n8n
 - [aws-serverless-wordpress](https://github.com/TomomasaSekino/aws-serverless-wordpress): WordPress on ECS Fargate, ALB and Aurora Serverless v2, built with Terraform
 - [aws-terraform-foundation](https://github.com/TomomasaSekino/aws-terraform-foundation): reusable Terraform module for a multi-AZ VPC
 - [hybrid-architecture-aix-to-aws](https://github.com/TomomasaSekino/hybrid-architecture-aix-to-aws): Terraform prototype for a staged move from AIX to AWS, using a fictional on-premises site
@@ -72,6 +74,8 @@ ITインフラエンジニアです。銀行・保険・製造・自治体など
 
 業務ではなく、個人で作ったものです。
 
+- [arbw-rag](https://github.com/TomomasaSekino/arbw-rag)：本番稼働中のRAG検索基盤。WordPressの記事を毎日同期し、PostgreSQL/pgvectorとn8nで検索APIを提供
+- [shaman-n8n](https://github.com/TomomasaSekino/shaman-n8n)：本番稼働中の記事下書きパイプライン。調査・本文・画像からWordPressの下書き保存までをn8nで自動化
 - [aws-serverless-wordpress](https://github.com/TomomasaSekino/aws-serverless-wordpress)：ECS Fargate・ALB・Aurora Serverless v2のWordPressをTerraformで構築
 - [aws-terraform-foundation](https://github.com/TomomasaSekino/aws-terraform-foundation)：複数AZのVPCを作る再利用可能なTerraformモジュール
 - [hybrid-architecture-aix-to-aws](https://github.com/TomomasaSekino/hybrid-architecture-aix-to-aws)：架空のオンプレミス環境を想定した、AIXからAWSへの段階移行のTerraform試作
